@@ -13,7 +13,7 @@ export const menus: Menu[] = [
 		plans: [
 			{
 				name: '一般',
-				price: 4550
+				price: 4500
 			},
 			{
 				name: '中学生・高校生',
@@ -29,78 +29,29 @@ export const menus: Menu[] = [
 		category: 'カラー',
 		plans: [
 			{
-				name: 'カラー＋カット',
+				name: 'カットカラー（リタッチ）',
 				price: 7700,
-				description: 'リタッチ45日以内'
+				description: 'カット＋カラー（リタッチ45日以内）'
 			},
 			{
-				name: 'カラー全体染め＋カット',
+				name: 'カットカラー全体染め',
 				price: 9900,
-				description: 'ロングは＋￥1100'
+				description: 'カット＋カラー全体染め、全体ロングは＋￥1100'
 			},
 			{
-				name: 'カラー(リタッチのみ)',
+				name: 'カラー（リタッチのみ）',
 				price: 5500,
 				description: 'リタッチ2cm以内'
 			},
 			{
-				name: '店長イチオシ！和漢カラー＋カット＋トリートメント',
+				name: '店長イチオシ！和漢カラー、カット、トリートメント',
 				price: 13200,
 				description: 'ハーブトリートメントカラー'
 			},
 			{
 				name: '和漢カラーのみ',
 				price: 7700,
-				description: '和漢ハーブカラー'
-			}
-		]
-	},
-	{
-		category: 'ネイル',
-		plans: [
-			{
-				name: 'ワンカラー',
-				price: 4400
-			},
-			{
-				name: 'グラデーション',
-				price: 4400
-			},
-			{
-				name: 'マグネット',
-				price: 4950
-			},
-			{
-				name: 'ミラー(ワンカラーまたはグラデ)',
-				price: 4950
-			},
-			{
-				name: 'フレンチ',
-				price: 4950
-			},
-			{
-				name: '＋ミニオプション',
-				price: 550
-			},
-			{
-				name: '＋ベースカラー追加',
-				price: 1100
-			},
-			{
-				name: '＋カラー１色追加',
-				price: 110
-			},
-			{
-				name: '＋マットコート',
-				price: 550
-			},
-			{
-				name: '定額A',
-				price: 4950
-			},
-			{
-				name: '定額B',
-				price: 5500
+				description: '和漢ハーブカラー、カットなし'
 			}
 		]
 	},

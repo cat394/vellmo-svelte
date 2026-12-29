@@ -79,10 +79,6 @@
 					>取り扱い商品</a
 				>
 			</li>
-			<li>
-				<a href={link('others')} aria-current={page.url.pathname === link('others')}>その他サービス</a
-				>
-			</li>
 			<li><a href={link('external/line')} target="_blank">LINEで予約</a></li>
 		</ul>
 	</nav>

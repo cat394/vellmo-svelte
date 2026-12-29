@@ -27,13 +27,6 @@
 		description={'当店では市販では売られていないような、様々な美容アイテムも取り扱っております。'}
 		href={link('products')}
 	/>
-	<LinkCard
-		style="--hue:67.8;"
-		{headingLevel}
-		title="その他サービス"
-		description="当店では、基本的な美容サービスの他にもネイルも行っています。"
-		href={link('others')}
-	/>
 </section>
 
 <style>
